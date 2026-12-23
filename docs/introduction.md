@@ -4,7 +4,7 @@ Software engineering is the disciplined design, building, testing and maintenanc
 
 ## The software crisis
 
-In the 1960s, software grew larger and more complex. Many projects ran late, exceeded budgets or failed. This became known as the **software crisis**. The 1968 NATO conference in Germany popularised the term *software engineering*, calling for engineering discipline in software work.
+In the 1960s, software grew larger and more complex. Many projects ran late, exceeded budgets or failed. This became known as the software crisis. The 1968 NATO conference in Germany popularised the term *software engineering*, calling for engineering discipline in software work.
 
 ## How the process evolved
 
