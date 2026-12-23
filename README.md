@@ -1,4 +1,4 @@
 # team-git-handbook
 github team work
 
-Team Members: Natnael
+Team Members: Robel (Maintainer), Samson(contributor), Natnael(contributor)
