@@ -8,10 +8,10 @@ Example: (name one certificate and why it's useful)
 (Who gives it? What happens if you work without a required one?)
 Example: (name one licensed profession and why it matters)
 
-## Difference
+# Difference
 (Compare them: proof of skill vs. legal permission)
 
-## Example commands
+# Example commands
     git push -u origin feature/name
 (what this does)
 
