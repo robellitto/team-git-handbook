@@ -1,36 +1,68 @@
-# Impact of Software on Economy, Society and Environment
+# Basic Git Commands
 
-Software shapes how people work, communicate and use resources, so engineers must consider its effects.
+Git is a version control system that helps developers track changes in their projects. It allows multiple developers to work on the same project, manage different versions of files, and collaborate effectively.
 
-## Economy
+## 1. git init
 
-Software raises productivity and creates new jobs and businesses, such as mobile banking and online trade. It can also replace some tasks, and failures can cost a great deal of money.
+The `git init` command creates a new Git repository in the current directory. It allows Git to start tracking the project.
 
-## Society and safety
+**Example:**
 
-It improves access to education, health care and communication. It also raises concerns about privacy, security, misinformation and unequal access.
+```bash
+git init
+```
 
-Faulty software can cause physical harm. The Therac-25 radiation therapy machine gave patients massive overdoses in the 1980s, partly because of software errors.
+## 2. git status
 
-## Environment
+The `git status` command shows the current state of the working directory. It tells us which files are modified, staged, or untracked.
 
-- **Benefits:** remote work can reduce travel, and monitoring systems help save energy and water.
-- **Costs:** data centres use large amounts of electricity, and short device lifetimes add to e-waste.
-
-## The engineer's responsibility
-
-Test carefully, protect user data, design for accessibility and write efficient code.
-
-## Example commands
-
-Check which files have changed:
+**Example:**
 
 ```bash
 git status
 ```
 
-Save a staged change with a clear message:
+## 3. git add
+
+The `git add` command moves changes into the staging area. It prepares files to be included in the next commit.
+
+**Examples:**
 
 ```bash
-git commit -m "Describe the change"
+git add filename
+git add .
 ```
+
+## 4. git commit
+
+The `git commit` command saves staged changes to the repository history. Each commit should have a meaningful message describing the changes.
+
+**Example:**
+
+```bash
+git commit -m "Add project documentation"
+```
+
+## 5. git log
+
+The `git log` command displays the history of commits. It helps developers see previous changes and identify who made them.
+
+**Example:**
+
+```bash
+git log --oneline
+```
+
+## 6. git diff
+
+The `git diff` command shows the differences between the working directory and the last committed version. It helps developers review their changes before committing.
+
+**Example:**
+
+```bash
+git diff
+```
+
+## Conclusion
+
+Learning basic Git commands helps developers manage their projects, track changes, and collaborate with other team members. These commands are essential for working with Git effectively.
