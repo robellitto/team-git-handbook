@@ -1,4 +1,4 @@
 # team-git-handbook
 github team work
 
-Team members: Samson
+Team members: Robel (Maintainer), Samson(contributor)
