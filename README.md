@@ -1,4 +1,4 @@
 # team-git-handbook
 github team work
 
-Team Members: Robera
+Team Members: Robel (Maintainer), Samson(contributor), Natnael(contributor), samuel atnafu (contibutor), Robera(contributor)
