@@ -19,7 +19,7 @@ Accreditation is an official review showing that an **education programme** meet
 ## Examples
 
 - **ABET** accredits computing and engineering programmes, including software engineering.
-- **The Washington Accord** is an agreement among member bodies to recognise each other's accredited professional engineering degrees.
+- **The Washington Accord** is basically an agreement among member bodies to recognise each other's accredited professional engineering degrees.
 
 ## Why it matters
 
